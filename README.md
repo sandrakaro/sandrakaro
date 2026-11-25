@@ -1,4 +1,4 @@
-## Welcome to my github!
+## Welcome to my GitHub!
 ![Banner](images/banner.png)
    
 🔭 Currently working on two full-stack applications and a data science project.   
