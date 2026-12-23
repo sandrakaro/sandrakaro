@@ -1,7 +1,6 @@
 ## Welcome to my GitHub!
 ![Banner](images/banner.png)
-   
-🔭 Currently working on two full-stack applications.   
+ 
 🌱 Currently learning JavaScript and Swift/SwiftUI.
 <!--
 **sandrakaro/sandrakaro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
