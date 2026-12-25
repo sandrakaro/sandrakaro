@@ -3,7 +3,7 @@
 **Software Developer**   
 *BSc Computer Science student specializing in Software Engineering and Data Science*
 
-> **Skillset**   
+> ### Skillset  
 > Focusing on full-stack and machine learning.   
 > Most comfortable with Python, Java, and Web Development.   
 > ***Currently learning:*** JavaScript, Swift/SwiftUI
